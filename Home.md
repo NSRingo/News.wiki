@@ -1,12 +1,12 @@
-# 简介
+## 简介
   * 保持模块启用，即可正常使用「News」并自定义部分设置与参数。
 
   * 注:
     * 需要同时启用[`📍定位服务`](./📍-定位服务)模块配合使用。
     * 加载「News」内容需`gateway.icloud.com`走`🇺🇸美国`代理线路（已包含在“预置`策略组`的模块”中）。
 
-# 使用说明
-## 🆕V3版
+## 使用说明
+### 🆕V3版
   * 未装有SIM卡的iOS/iPadOS/macOS设备，可省略`✈️飞行模式`相关步骤
   1. 启用[`📍定位服务`](./📍-定位服务) + [`📰News`](./📰-News)两个模块
   2. 根据您所使用的代理APP不同，指定相关分流策略为`🇺🇸美国`（或其他`News`可用地区）代理线路，无分流配置的可以`全局模式`并采用`🇺🇸美国`代理线路
@@ -22,7 +22,7 @@
   * 注:
     * 关闭`✈️飞行模式`后，如再次触发了基于SIM卡的[移动设备网络代码](https://zh.wikipedia.org/wiki/移动设备网络代码)「MCC / MNC」检测，则Apple News会回到[解锁状态说明](#解锁状态说明)中的`解锁失效`状态。
 
-## V1版
+### V1版
 <details> <summary>已归档，不再更新</summary>
 
   * 未装有SIM卡的iOS/iPadOS/macOS设备，可省略`✈️飞行模式`相关步骤
@@ -42,7 +42,7 @@
 
 </details>
 
-# 解锁状态说明
+## 解锁状态说明
 |  锁定状态  | 解锁成功 | 解锁失效 | 
 | :---: | :---: | :---: |
 | 未通过地区检测  | 已成功通过地区检测 | 通过检测后，再次触发检测时未通过检测  |
@@ -50,14 +50,14 @@
 |<p> Apple News isn't supported in your current region. </p>|<p> **Feed Unavailable**  <br> There may be a problem with the sever or network. Plase try again later. </p>|<p> **Feed Unavailable** <br> Apple News isn't supported in your current region. </p>|
 |![🔒锁定状态截图](../blob/main/ScreenShots/Apple%20News%20-%20Locked%20-%20iOS.jpeg?raw=true "Apple News - Locked - iOS")|![🔓解锁成功截图](../blob/main/ScreenShots/Apple%20News%20-%20Unlock%20Success%20-%20iOS.jpeg?raw=true "Apple News - Unlock Success - iOS")|![🔒解锁失效截图](../blob/main/ScreenShots/Apple%20News%20-%20Unlock%20Invalid%20-%20iOS.jpeg?raw=true "Apple News - Unlock Invalid - iOS")|
 
-# 关于新闻小组件
+## 关于新闻小组件
   * 新闻小组件`parsecd/1.0 ({Device}; {Version} {Build}) News/1`没有地区限制，可以任意区域环境下使用
   * 新闻小组件内容由`Siri建议`服务`api*.smoot.apple.com`提供，而不是`新闻`服务`news-*.apple.com`，已在`🆕新版Siri_Suggestions.*`中修复
-# 关于体育比分与赛事关注
+## 关于体育比分与赛事关注
   * 关注的球队与赛事内容由`体育`服务`WatchListKit.framework`提供，而不是`新闻`服务`news-*.apple.com`，已在`🆕V3版`中修复
 
-# 安装链接
-## 🆕V3版
+## 安装链接
+### 🆕V3版
 * Loon:
   * `插件`内置代理规则
   * 🆕点击一键安装: [News.plugin](https://www.nsloon.com/openloon/import?plugin=https://github.com/NSRingo/News/releases/latest/download/News.plugin " iRingo: 📰 News") 
@@ -84,7 +84,7 @@
   * 🆕点击一键安装: [News.srmodule](https://api.boxjs.app/shadowrocket/install?module=https://github.com/NSRingo/News/releases/latest/download/News.srmodule " iRingo: 📰 News")
   * `模块`链接(不含`规则集`): [News.srmodule](../releases/latest/download/News.srmodule " iRingo: 📰 News")
 
-## V1版
+### V1版
 <details> <summary>已归档，不再更新</summary>
 
 * Loon:
@@ -109,7 +109,7 @@
 
 </details>
 
-# 更新日志
+## 更新日志
 * v3.1.0
   * 优化与修复
     1. 移除 NanoCat-Me 的 URL polyfill, 改为 Web API 的 URL 
