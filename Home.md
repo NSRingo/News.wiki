@@ -1,44 +1,43 @@
 ## 简介
-  * 保持模块启用，即可正常使用「News」并自定义部分设置与参数。
-
-  * 注:
-    * 需要同时启用[`📍定位服务`](./📍-定位服务)模块配合使用。
-    * 加载「News」内容需`gateway.icloud.com`走`🇺🇸美国`代理线路（已包含在“预置`策略组`的模块”中）。
+* 保持模块启用，即可正常使用「News」并自定义部分设置与参数。
+* 注:
+  * 需要同时启用[`📍定位服务`](./📍-定位服务)模块配合使用。
+  * 加载「News」内容需`gateway.icloud.com`走`🇺🇸美国`代理线路（已包含在“预置`策略组`的模块”中）。
 
 ## 使用说明
 ### 🆕V3版
-  * 未装有SIM卡的iOS/iPadOS/macOS设备，可省略`✈️飞行模式`相关步骤
-  1. 启用[`📍定位服务`](./📍-定位服务) + [`📰News`](./📰-News)两个模块
-  2. 根据您所使用的代理APP不同，指定相关分流策略为`🇺🇸美国`（或其他`News`可用地区）代理线路，无分流配置的可以`全局模式`并采用`🇺🇸美国`代理线路
-  3. 打开`✈️飞行模式`
-  4. 重新打开一次`地图`（指清除`地图`后台进程）
-  5. 此时应在`Loon`的`仪表`-`最近请求`或`Surge`的`工具`-`最近请求`或`Quantumult X`的`网络活动`中观察到:
-     1. `检测设备信息`的`https://configuration.ls.apple.com/config/defaults`链接
-     2. `基于网络的地区检测`的`https://gspe1-ssl.ls.apple.com/pep/gcc`链接，且流量抓取结果不是`CN`
-  6. （首次加载`News`需保证`gateway.icloud.com`为海外线路）
-  7. 打开`News`，此时应是[解锁状态说明](#解锁状态说明)中的`解锁成功`状态
-  8. 关闭`✈️飞行模式`
-  9. 正常使用
-  * 注:
-    * 关闭`✈️飞行模式`后，如再次触发了基于SIM卡的[移动设备网络代码](https://zh.wikipedia.org/wiki/移动设备网络代码)「MCC / MNC」检测，则Apple News会回到[解锁状态说明](#解锁状态说明)中的`解锁失效`状态。
+* 未装有SIM卡的iOS/iPadOS/macOS设备，可省略`✈️飞行模式`相关步骤
+1. 启用[`📍定位服务`](./📍-定位服务) + [`📰News`](./📰-News)两个模块
+2. 根据您所使用的代理APP不同，指定相关分流策略为`🇺🇸美国`（或其他`News`可用地区）代理线路，无分流配置的可以`全局模式`并采用`🇺🇸美国`代理线路
+3. 打开`✈️飞行模式`
+4. 重新打开一次`地图`（指清除`地图`后台进程）
+5. 此时应在`Loon`的`仪表`-`最近请求`或`Surge`的`工具`-`最近请求`或`Quantumult X`的`网络活动`中观察到:
+   1. `检测设备信息`的`https://configuration.ls.apple.com/config/defaults`链接
+   2. `基于网络的地区检测`的`https://gspe1-ssl.ls.apple.com/pep/gcc`链接，且流量抓取结果不是`CN`
+6. （首次加载`News`需保证`gateway.icloud.com`为海外线路）
+7. 打开`News`，此时应是[解锁状态说明](#解锁状态说明)中的`解锁成功`状态
+8. 关闭`✈️飞行模式`
+9. 正常使用
+* 注:
+  * 关闭`✈️飞行模式`后，如再次触发了基于SIM卡的[移动设备网络代码](https://zh.wikipedia.org/wiki/移动设备网络代码)「MCC / MNC」检测，则Apple News会回到[解锁状态说明](#解锁状态说明)中的`解锁失效`状态。
 
 ### V1版
 <details> <summary>已归档，不再更新</summary>
 
-  * 未装有SIM卡的iOS/iPadOS/macOS设备，可省略`✈️飞行模式`相关步骤
-  1. 启用`修改地区检测为🇺🇸US` + `修改Apple Maps为🇨🇳CN` + `修改Apple News为🇺🇸US`三个模块
-  2. 指定相关代理线路为🇺🇸美国或其他可用地区,或者`全局模式`
-  3. 打开`✈️飞行模式`
-  4. 重新打开一次`地图`应用
-  5. 此时应在`Surge`的`最近请求`或`Quantumult X`的`网络活动`中观察到:
-     1. `检测设备信息`的`configuration.ls.apple.com`链接
-     2. `基于网络的地区检测`的`gspe1-ssl.ls.apple.com`链接，且流量抓取结果不是`CN`
-  6. 首次加载`Apple News`需保证`gateway.icloud.com`为海外线路
-  7. 打开`Apple News`，此时应是[解锁状态说明](#解锁状态说明)中的`解锁成功`状态
-  8. 关闭`✈️飞行模式`
-  9. 正常使用
-  * 注:
-    * 关闭`✈️飞行模式`后，如再次触发了基于SIM卡的[移动设备网络代码](https://zh.wikipedia.org/wiki/移动设备网络代码)「MCC / MNC」检测，则Apple News会回到[解锁状态说明](#解锁状态说明)中的`解锁失效`状态。
+* 未装有SIM卡的iOS/iPadOS/macOS设备，可省略`✈️飞行模式`相关步骤
+1. 启用`修改地区检测为🇺🇸US` + `修改Apple Maps为🇨🇳CN` + `修改Apple News为🇺🇸US`三个模块
+2. 指定相关代理线路为🇺🇸美国或其他可用地区,或者`全局模式`
+3. 打开`✈️飞行模式`
+4. 重新打开一次`地图`应用
+5. 此时应在`Surge`的`最近请求`或`Quantumult X`的`网络活动`中观察到:
+   1. `检测设备信息`的`configuration.ls.apple.com`链接
+   2. `基于网络的地区检测`的`gspe1-ssl.ls.apple.com`链接，且流量抓取结果不是`CN`
+6. 首次加载`Apple News`需保证`gateway.icloud.com`为海外线路
+7. 打开`Apple News`，此时应是[解锁状态说明](#解锁状态说明)中的`解锁成功`状态
+8. 关闭`✈️飞行模式`
+9. 正常使用
+* 注:
+  * 关闭`✈️飞行模式`后，如再次触发了基于SIM卡的[移动设备网络代码](https://zh.wikipedia.org/wiki/移动设备网络代码)「MCC / MNC」检测，则Apple News会回到[解锁状态说明](#解锁状态说明)中的`解锁失效`状态。
 
 </details>
 
@@ -51,10 +50,10 @@
 |![🔒锁定状态截图](../blob/main/ScreenShots/Apple%20News%20-%20Locked%20-%20iOS.jpeg?raw=true "Apple News - Locked - iOS")|![🔓解锁成功截图](../blob/main/ScreenShots/Apple%20News%20-%20Unlock%20Success%20-%20iOS.jpeg?raw=true "Apple News - Unlock Success - iOS")|![🔒解锁失效截图](../blob/main/ScreenShots/Apple%20News%20-%20Unlock%20Invalid%20-%20iOS.jpeg?raw=true "Apple News - Unlock Invalid - iOS")|
 
 ## 关于新闻小组件
-  * 新闻小组件`parsecd/1.0 ({Device}; {Version} {Build}) News/1`没有地区限制，可以任意区域环境下使用
-  * 新闻小组件内容由`Siri建议`服务`api*.smoot.apple.com`提供，而不是`新闻`服务`news-*.apple.com`，已在`🆕新版Siri_Suggestions.*`中修复
+* 新闻小组件`parsecd/1.0 ({Device}; {Version} {Build}) News/1`没有地区限制，可以任意区域环境下使用
+* 新闻小组件内容由`Siri建议`服务`api*.smoot.apple.com`提供，而不是`新闻`服务`news-*.apple.com`，已在`🆕新版Siri_Suggestions.*`中修复
 ## 关于体育比分与赛事关注
-  * 关注的球队与赛事内容由`体育`服务`WatchListKit.framework`提供，而不是`新闻`服务`news-*.apple.com`，已在`🆕V3版`中修复
+* 关注的球队与赛事内容由`体育`服务`WatchListKit.framework`提供，而不是`新闻`服务`news-*.apple.com`，已在`🆕V3版`中修复
 
 ## 安装链接
 ### 🆕V3版
