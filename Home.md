@@ -22,8 +22,8 @@
   * 关闭`✈️飞行模式`后，如再次触发了基于SIM卡的[移动设备网络代码](https://zh.wikipedia.org/wiki/移动设备网络代码)「MCC / MNC」检测，则Apple News会回到[解锁状态说明](#解锁状态说明)中的`解锁失效`状态。
 
 ### V1版
-<details> <summary>已归档，不再更新</summary>
-
+<details>
+  <summary>已归档，不再更新</summary>
 * 未装有SIM卡的iOS/iPadOS/macOS设备，可省略`✈️飞行模式`相关步骤
 1. 启用`修改地区检测为🇺🇸US` + `修改Apple Maps为🇨🇳CN` + `修改Apple News为🇺🇸US`三个模块
 2. 指定相关代理线路为🇺🇸美国或其他可用地区,或者`全局模式`
@@ -38,7 +38,6 @@
 9. 正常使用
 * 注:
   * 关闭`✈️飞行模式`后，如再次触发了基于SIM卡的[移动设备网络代码](https://zh.wikipedia.org/wiki/移动设备网络代码)「MCC / MNC」检测，则Apple News会回到[解锁状态说明](#解锁状态说明)中的`解锁失效`状态。
-
 </details>
 
 ## 解锁状态说明
@@ -84,8 +83,8 @@
   * `模块`链接(不含`规则集`): [News.srmodule](../releases/latest/download/News.srmodule " iRingo: 📰 News")
 
 ### V1版
-<details> <summary>已归档，不再更新</summary>
-
+<details>
+  <summary>已归档，不再更新</summary>
 * Loon:
   * 预置策略组的模块:[Apple_News.plugin](../raw/main/archive/modules/Apple_News.plugin " Unlock Apple News 🇺🇸US") (Author:@Tartarus2014) (该插件需要匹配代理策略组)
 * Quantumult X:
@@ -105,7 +104,6 @@
     * 针对策略组为`🍎 苹果服务`的模块(如:ACL4SSR):[Apple_News_for_ACL4SSR.sgmodule](../raw/main/archive/modules/Apple_News_for_ACL4SSR.sgmodule " Unlock Apple News 🇺🇸US")
     * 针对策略组为`Apple News`的模块:[Apple_News_for_Apple_News.sgmodule](../raw/main/archive/modules/Apple_News_for_Apple_News.sgmodule " Unlock Apple News 🇺🇸US")
     * 针对策略组为`🇺🇸美国`的模块:[Apple_News_for_US_icon.sgmodule](../raw/main/archive/modules/Apple_News_for_US_icon.sgmodule " Unlock Apple News 🇺🇸US")
-
 </details>
 
 ## 更新日志
