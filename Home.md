@@ -47,8 +47,7 @@
 | 未通过地区检测  | 已成功通过地区检测 | 通过检测后，再次触发检测时未通过检测  |
 | 请在`✈️飞行模式`下通过`Wi-Fi`或`有线网络`再次执行解锁步骤  | `gateway.icloud.com`需走代理才能完整加载内容 | 请在`✈️飞行模式`下通过`Wi-Fi`或`有线网络`再次执行解锁步骤  |
 |<p> Apple News isn't supported in your current region. </p>|<p> **Feed Unavailable**  <br/> There may be a problem with the sever or network. Plase try again later. </p>|<p> **Feed Unavailable** <br/> Apple News isn't supported in your current region. </p>|
-|![🔒锁定状态截图](../raw/main/images/screenshot/Apple%20News%20-%20Locked%20-%20iOS.jpeg "Apple News - Locked - iOS")|![🔓解锁成功截图](../raw/main/images/screenshot/Apple%20News%20-%20Unlock%20Success%20-%20iOS.jpeg "Apple News - Unlock Success - iOS")|![🔒解锁失效截图](../raw/main/images/screenshot/Apple%20News%20-%20Unlock%20Invalid%20-%20iOS.jpeg "Apple News - Unlock Invalid - iOS")|
-
+|![🔒锁定状态截图](https://github.com/NSRingo/News/raw/main/images/screenshot/Apple%20News%20-%20Locked%20-%20iOS.jpeg "Apple News - Locked - iOS")|![🔓解锁成功截图](https://github.com/NSRingo/News/raw/main/images/screenshot/Apple%20News%20-%20Unlock%20Success%20-%20iOS.jpeg "Apple News - Unlock Success - iOS")|![🔒解锁失效截图](https://github.com/NSRingo/News/raw/main/images/screenshot/Apple%20News%20-%20Unlock%20Invalid%20-%20iOS.jpeg "Apple News - Unlock Invalid - iOS")|
 ## 关于新闻小组件
 * 新闻小组件`parsecd/1.0 ({Device}; {Version} {Build}) News/1`没有地区限制，可以任意区域环境下使用
 * 新闻小组件内容由`Siri建议`服务`api*.smoot.apple.com`提供，而不是`新闻`服务`news-*.apple.com`，已在`🆕新版Siri_Suggestions.*`中修复
