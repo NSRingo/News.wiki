@@ -24,6 +24,7 @@
 ### V1版
 <details>
   <summary>已归档，不再更新</summary>
+
 * 未装有SIM卡的iOS/iPadOS/macOS设备，可省略`✈️飞行模式`相关步骤
 1. 启用`修改地区检测为🇺🇸US` + `修改Apple Maps为🇨🇳CN` + `修改Apple News为🇺🇸US`三个模块
 2. 指定相关代理线路为🇺🇸美国或其他可用地区,或者`全局模式`
