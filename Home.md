@@ -54,6 +54,7 @@
 ## 关于体育比分与赛事关注
 * 关注的球队与赛事内容由`体育`服务`WatchListKit.framework`提供，而不是`新闻`服务`news-*.apple.com`，已在`🆕V3版`中修复
 
+<!--ignore:start-->
 ## 安装链接
 ### 🆕V3版
 * Loon:
@@ -106,6 +107,7 @@
     * 针对策略组为`Apple News`的模块:[Apple_News_for_Apple_News.sgmodule](../raw/main/archive/modules/Apple_News_for_Apple_News.sgmodule " Unlock Apple News 🇺🇸US")
     * 针对策略组为`🇺🇸美国`的模块:[Apple_News_for_US_icon.sgmodule](../raw/main/archive/modules/Apple_News_for_US_icon.sgmodule " Unlock Apple News 🇺🇸US")
 </details>
+<!--ignore:end-->
 
 ## 更新日志
 * v3.1.0
